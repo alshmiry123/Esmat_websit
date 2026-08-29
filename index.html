@@ -1,184 +1,311 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>المهندس عصمت السبئي - خبير هندسة الاتصالات</title>
+    <meta name="description" content="Experience luxury at its finest. Book your stay at the Grand Horizon Hotel, where comfort meets elegance.">
+    <meta name="keywords" content="Hotel, Luxury, Booking, Vacation, Suite, Resort">
+    <title>Grand Horizon Hotel | Luxury & Elegance</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="CSS/style.css">
 </head>
-
 <body>
-    <!-- شريط التنقل -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <h2>المهندس عصمت السبئي</h2>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#home">الرئيسية</a></li>
-                <li><a href="#about">عن المهندس</a></li>
-                <li><a href="#services">خدماتنا</a></li>
-                <li><a href="#projects">مشاريعنا</a></li>
-                <li><a href="#contact">اتصل بنا</a></li>
-            </ul>
-        </div>
-    </nav>
 
-    <!-- القسم الرئيسي -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>المهندس عصمت عبد المجيد السبئي</h1>
-            <h2>خبير هندسة اتصالات - رائد في حلول المستقبل</h2>
-            <p>نحو اتصالات أسرع، أكثر ذكاءً، وأعلى كفاءة. نقدم حلولاً متكاملة تجمع بين الخبرة العملية وأحدث التقنيات
-                العالمية.</p>
-            <button class="cta-button">اطلب استشارة مجانية</button>
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home">GRAND<span>HORIZON</span></a>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#rooms">Rooms</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-cta">
+                <a href="#booking" class="btn btn-primary">Book Now</a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
         </div>
-        <div class="hero-image">
-            <div class="placeholder-image">🌐</div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Where Luxury Meets Serenity</h1>
+            <p>Indulge in a world of elegance and comfort. Your perfect escape awaits at the Grand Horizon Hotel.</p>
+            <div class="hero-btns">
+                <a href="#rooms" class="btn btn-secondary">Explore Rooms</a>
+                <a href="#booking" class="btn btn-primary">Reserve Today</a>
+            </div>
         </div>
     </section>
 
-    <!-- قسم عن المهندس -->
-    <section id="about" class="about">
+    <!-- Booking Quick Search -->
+    <section id="booking" class="booking-section">
         <div class="container">
-            <h2 class="section-title">عن المهندس</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>المهندس عصمت عبد المجيد هزاع عبد الغني السبئي</h3>
-                    <p>مهندس اتصالات متخصص مع خبرة واسعة في تصميم وتنفيذ مشاريع الاتصالات المتطورة. ألتزم بتقديم حلول
-                        تقنية مبتكرة تلبي أعلى معايير الجودة وتواكب أحدث التطورات العالمية في مجال هندسة الاتصالات.</p>
+            <form id="booking-form" class="booking-form">
+                <div class="form-group">
+                    <label for="check-in">Check-In</label>
+                    <input type="date" id="check-in" required>
+                </div>
+                <div class="form-group">
+                    <label for="check-out">Check-Out</label>
+                    <input type="date" id="check-out" required>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Guests</label>
+                    <select id="guests">
+                        <option value="1">1 Adult</option>
+                        <option value="2" selected>2 Adults</option>
+                        <option value="3">3 Adults</option>
+                        <option value="4">Family (4+)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="room-type">Room Type</label>
+                    <select id="room-type">
+                        <option value="deluxe">Deluxe Room</option>
+                        <option value="suite">Executive Suite</option>
+                        <option value="presidential">Presidential Suite</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Check Availability</button>
+            </form>
+        </div>
+    </section>
 
-                    <div class="expertise">
-                        <h4>مجالات التخصص:</h4>
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <h2 class="section-title">Our Luxurious Accommodations</h2>
+            <p class="section-subtitle">Designed for ultimate relaxation and refined taste.</p>
+
+            <div class="rooms-grid">
+                <!-- Room 1 -->
+                <div class="room-card">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" alt="Deluxe Room">
+                        <div class="room-price">$199 / Night</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Garden View</h3>
+                        <p>Spacious room with a private balcony overlooking our lush gardens.</p>
                         <ul>
-                            <li>شبكات الألياف البصرية FTTH</li>
-                            <li>الأنظمة اللاسلكية والموجات الدقيقة</li>
-                            <li>أنظمة الاتصالات المؤسسية</li>
-                            <li>حلول الأمن والمراقبة التقنية</li>
-                            <li>استشارات هندسة الاتصالات</li>
-                            <li>صيانة الشبكات والدعم الفني</li>
+                            <li><i class="fas fa-bed"></i> King Size Bed</li>
+                            <li><i class="fas fa-wifi"></i> Free Wi-Fi</li>
+                            <li><i class="fas fa-coffee"></i> Mini Bar</li>
                         </ul>
+                        <a href="#booking" class="btn btn-outline">Select Room</a>
                     </div>
                 </div>
-                <div class="about-image">
-                    <div class="placeholder-image"><img src="images/Esmat.jpg" alt=""></div>
+
+                <!-- Room 2 -->
+                <div class="room-card">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Executive Suite">
+                        <div class="room-price">$349 / Night</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Executive Ocean Suite</h3>
+                        <p>Luxury suite with panoramic ocean views and a separate living area.</p>
+                        <ul>
+                            <li><i class="fas fa-water"></i> Ocean View</li>
+                            <li><i class="fas fa-utensils"></i> Room Service</li>
+                            <li><i class="fas fa-bath"></i> Jacuzzi</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline">Select Room</a>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80" alt="Presidential Suite">
+                        <div class="room-price">$799 / Night</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Presidential Penthouse</h3>
+                        <p>The pinnacle of luxury with 360-degree views, private pool, and butler service.</p>
+                        <ul>
+                            <li><i class="fas fa-swimming-pool"></i> Private Pool</li>
+                            <li><i class="fas fa-user-tie"></i> 24/7 Butler</li>
+                            <li><i class="fas fa-wine-glass-alt"></i> Wine Cellar</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline">Select Room</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- قسم الخدمات -->
-    <section id="services" class="services">
+    <!-- Facilities Section -->
+    <section id="facilities" class="facilities">
         <div class="container">
-            <h2 class="section-title">خدماتنا المتخصصة</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">🌐</div>
-                    <h3>شبكات الألياف البصرية</h3>
-                    <p>تصميم وتركيب شبكات FTTH بأعلى معايير الجودة العالمية</p>
+            <h2 class="section-title">World-Class Facilities</h2>
+            <div class="facilities-grid">
+                <div class="facility-item">
+                    <i class="fas fa-spa"></i>
+                    <h3>Zen Wellness Spa</h3>
+                    <p>Rejuvenate your body and soul with our signature treatments.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">📡</div>
-                    <h3>الأنظمة اللاسلكية</h3>
-                    <p>حلول اتصال لاسلكي متقدمة للمدن والشركات والمؤسسات</p>
+                <div class="facility-item">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Fitness Center</h3>
+                    <p>State-of-the-art equipment to keep you fit during your stay.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">🏢</div>
-                    <h3>أنظمة الاتصالات المؤسسية</h3>
-                    <p>أنظمة PABX و VOIP متكاملة للشركات والمباني الذكية</p>
+                <div class="facility-item">
+                    <i class="fas fa-swimming-pool"></i>
+                    <h3>Infinity Pool</h3>
+                    <p>Relax by the water with stunning views of the horizon.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">📹</div>
-                    <h3>أنظمة المراقبة والأمن</h3>
-                    <p>تصميم وتركيب أنظمة CCTV متطورة للسلامة والأمان</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🔧</div>
-                    <h3>استشارات هندسية</h3>
-                    <p>دراسات جدوى وتحليل شبكات واستشارات متخصصة</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">⚡</div>
-                    <h3>الصيانة والدعم الفني</h3>
-                    <p>عقود صيانة دورية وخدمة عملاء على مدار الساعة</p>
+                <div class="facility-item">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Fine Dining</h3>
+                    <p>Award-winning chefs serving international and local cuisines.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- قسم المشاريع -->
-    <section id="projects" class="projects">
+    <!-- Special Offers Section -->
+    <section id="offers" class="offers">
         <div class="container">
-            <h2 class="section-title">مشاريعنا</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">📊</div>
-                    <h3>شبكة ألياف بصرية لمجمع سكني</h3>
-                    <p>تصميم وتنفيذ شبكة FTTH لمجمع سكني متكامل</p>
+            <div class="offer-banner">
+                <div class="offer-content">
+                    <span>Summer Special</span>
+                    <h2>Get 25% Off Your Extended Stay</h2>
+                    <p>Book 4 nights or more and receive a 25% discount plus a free spa voucher.</p>
+                    <a href="#booking" class="btn btn-primary">Claim Offer</a>
                 </div>
-                <div class="project-card">
-                    <div class="project-image">🏭</div>
-                    <h3>نظام اتصالات لمصنع</h3>
-                    <p>تركيب نظام اتصالات متكامل لشركة صناعية</p>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">🏨</div>
-                    <h3>شبكة فندق ذكي</h3>
-                    <p>تنفيذ شبكة اتصالات متطورة لفندق 5 نجوم</p>
+                <div class="offer-image">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80" alt="Special Offer">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- قسم الاتصال -->
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">What Our Guests Say</h2>
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"An absolutely breathtaking experience. The service was impeccable and the views from the suite were stunning."</p>
+                    <div class="guest-info">
+                        <strong>Sarah Johnson</strong>
+                        <span>UK</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The best hotel I've ever stayed at. The spa is a must-visit and the staff goes above and beyond."</p>
+                    <div class="guest-info">
+                        <strong>Michael Chen</strong>
+                        <span>Singapore</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">اتصل بنا</h2>
-            <div class="contact-content">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
                 <div class="contact-info">
-                    <h3>معلومات الاتصال</h3>
-                    <div class="contact-item">
-                        <span class="icon">📱</span>
-                        <span class="text">734696646</span>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>123 Luxury Drive, Paradise Island, PI 4567</p>
+                        </div>
                     </div>
-                    <div class="contact-item">
-                        <span class="icon">✉️</span>
-                        <span class="text">esmatabdulmageed77055@gmail.com</span>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Reservations</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
                     </div>
-                    <div class="contact-item">
-                        <span class="icon">🕒</span>
-                        <span class="text">أيام العمل: الأحد - الخميس</span>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p>stay@grandhorizon.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Working Hours</h3>
+                            <p>Reception: 24/7</p>
+                            <p>Spa & Gym: 06:00 - 22:00</p>
+                        </div>
                     </div>
                 </div>
-                <form class="contact-form">
-                    <input type="text" placeholder="الاسم الكامل" required>
-                    <input type="email" placeholder="البريد الإلكتروني" required>
-                    <input type="tel" placeholder="رقم الجوال">
-                    <select required>
-                        <option value="">اختر الخدمة المطلوبة</option>
-                        <option value="ftth">شبكات الألياف البصرية</option>
-                        <option value="wireless">الأنظمة اللاسلكية</option>
-                        <option value="enterprise">أنظمة الاتصالات المؤسسية</option>
-                        <option value="cctv">أنظمة المراقبة والأمن</option>
-                        <option value="consultation">استشارات هندسية</option>
-                        <option value="maintenance">الصيانة والدعم الفني</option>
-                    </select>
-                    <textarea placeholder="الرسالة أو تفاصيل الطلب" rows="5" required></textarea>
-                    <button type="submit">إرسال الرسالة</button>
-                </form>
+                <div class="contact-map">
+                    <!-- Placeholder for Interactive Map -->
+                    <div class="map-placeholder">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.8354345093747!2d144.9630576153166!3d-37.81410797975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0x5045675218ce6e0!2sMelbourne%20VIC%2C%20Australia!5e0!3m2!1sen!2sus!4v1615456100000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- الفوتر -->
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 المهندس عصمت السبئي - جميع الحقوق محفوظة</p>
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <a href="#">GRAND<span>HORIZON</span></a>
+                    </div>
+                    <p>Redefining luxury hospitality since 1995. Experience the difference of personalized service and exquisite surroundings.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#offers">Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Grand Horizon Hotel. All Rights Reserved.</p>
+            </div>
         </div>
     </footer>
 
     <script src="Javascript/jscript.js"></script>
 </body>
-
 </html>
